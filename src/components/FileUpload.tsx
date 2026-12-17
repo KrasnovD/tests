@@ -5,7 +5,7 @@ import { generateQuestions } from "../generator";
 import { parseQuestionsList } from "../parser";
 import type { Question } from "../types";
 
-pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+pdfjsLib.GlobalWorkerOptions.workerSrc = "/tests/pdf.worker.min.mjs";
 
 async function extractPdfText(buffer: ArrayBuffer): Promise<string> {
   const loadingTask = pdfjsLib.getDocument({ data: buffer });
